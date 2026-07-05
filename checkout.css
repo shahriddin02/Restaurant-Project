@@ -1,0 +1,361 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdfbf7;
+    color: #333333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 20px 40px;
+    border-bottom: 1px solid #f0eae1;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #a64b2a;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666666;
+    font-weight: 500;
+    margin: 20px;
+}
+
+.nav-links a:hover {
+        color: #a64b2a;
+
+}
+
+.page-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #111111;
+    margin-bottom: 5px;
+}
+
+.page-subtitle {
+    font-size: 15px;
+    color: #777777;
+    margin-bottom: 40px;
+}
+
+/* Сетка оформления */
+.checkout-wrapper {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.checkout-form-column {
+    flex: 2;
+    min-width: 350px;
+}
+
+.form-card {
+    background-color: #ffffff;
+    border-radius: 24px;
+    padding: 40px;
+    border: 1px solid #f5eee6;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.form-card h2 {
+    font-size: 20px;
+    color: #111111;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    margin-top: 35px;
+}
+
+/* Поля ввода */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555555;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    background-color: #fdfbf7;
+    border: 1px solid #e8dfd3;
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #a64b2a;
+}
+
+/* Радиокнопки выбора оплаты */
+.payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.payment-radio-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    cursor: pointer;
+    color: #444444;
+}
+
+/* Правая колонка */
+.order-summary-card {
+    flex: 1;
+    min-width: 320px;
+    background-color: #ffffff;
+    border-radius: 24px;
+    padding: 30px;
+    border: 1px solid #f5eee6;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.order-summary-card h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: #111111;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #555555;
+}
+
+.summary-divider {
+    border: none;
+    border-top: 1px solid #f0eae1;
+    margin: 20px 0;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 24px;
+    font-weight: bold;
+    color: #111111;
+    margin-bottom: 30px;
+}
+
+.total-row span:last-child {
+    color: #a64b2a;
+}
+
+.place-order-button {
+    width: 100%;
+    background-color: #a64b2a;
+    color: #ffffff;
+    border: none;
+    padding: 18px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.place-order-button:hover {
+    background-color: #8c3d20;
+}
+
+.error-text {
+    color: #d93838;
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.footer {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-top: 1px solid #f0eae1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #666666;
+    margin: 0 10px;
+}
+
+/* Стили для мини-карточек товаров в Summary */
+.checkout-items-preview {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 240px;
+    /* Если товаров много, появится прокрутка */
+    overflow-y: auto;
+    padding-right: 5px;
+    margin-bottom: 20px;
+}
+
+.checkout-mini-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.checkout-mini-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e6ded4;
+}
+
+.checkout-mini-info {
+    flex: 1;
+}
+
+.checkout-mini-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1512;
+    margin-bottom: 2px;
+}
+
+.checkout-mini-meta {
+    font-size: 12px;
+    color: #8c8175;
+}
+
+.checkout-mini-price {
+    font-size: 14px;
+    font-weight: 700;
+    color: #a64b2a;
+}
+
+
+/* Премиальные стили для SVG иконок в шапке */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: #6b6259;
+    /* Базовый цвет иконок по макету */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+    text-decoration: none;
+}
+
+.header-icon {
+    width: 22px;
+    /* Точный размер как на фото */
+    height: 22px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Эффект наведения */
+.icon-btn:hover {
+    color: #a64b2a;
+}
+
+/* Стиль для активной страницы (например, когда мы в корзине) */
+.cart-icon-link.active {
+    color: #a64b2a;
+}
+
+/* Позиционирование ссылки корзины для правильного размещения badge */
+.cart-icon-link {
+    position: relative;
+}
+
+/* Красный кружок с цифрой */
+.cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    background-color: #d93838; /* Яркий красный цвет */
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 50%;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ffffff; /* Белая обводка, чтобы отделять от иконки */
+}
+
+/* Позиционирование ссылки избранного */
+.fav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Кружок с цифрой для Избранного */
+.fav-badge {
+    position: absolute;
+    top: -8px;
+    right: -14px;
+    background-color: #a64b2a; /* Фирменный шоколадный/розовый цвет бренда */
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 50%;
+    min-width: 15px;
+    height: 15px;
+    padding: 0 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ffffff;
+}
